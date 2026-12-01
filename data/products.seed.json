@@ -1,0 +1,3107 @@
+[
+ {
+  "slug": "lacoste-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-01/lacoste.jpg",
+   "products/lacoste-tracksuits-01/lacoste-2.jpg",
+   "products/lacoste-tracksuits-01/lacoste-3.jpg",
+   "products/lacoste-tracksuits-01/lacoste-4.jpg",
+   "products/lacoste-tracksuits-01/lacoste-5.jpg",
+   "products/lacoste-tracksuits-01/lacoste-6.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/lacoste-tracksuits-01/lacoste.jpg",
+     "products/lacoste-tracksuits-01/lacoste-2.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/lacoste-tracksuits-01/lacoste-3.jpg",
+     "products/lacoste-tracksuits-01/lacoste-4.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/lacoste-tracksuits-01/lacoste-5.jpg",
+     "products/lacoste-tracksuits-01/lacoste-6.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lacoste-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-02/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-03/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-04",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-04/lacoste.jpg",
+   "products/lacoste-tracksuits-04/lacoste-2.jpg",
+   "products/lacoste-tracksuits-04/lacoste-3.jpg",
+   "products/lacoste-tracksuits-04/lacoste-4.jpg"
+  ],
+  "variants": [
+   {
+    "color": "blue",
+    "images": [
+     "products/lacoste-tracksuits-04/lacoste.jpg"
+    ]
+   },
+   {
+    "color": "beige",
+    "images": [
+     "products/lacoste-tracksuits-04/lacoste-2.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/lacoste-tracksuits-04/lacoste-3.jpg"
+    ]
+   },
+   {
+    "color": "green",
+    "images": [
+     "products/lacoste-tracksuits-04/lacoste-4.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lacoste-tracksuits-05",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-05/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-06",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-06/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tracksuits-01/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tracksuits-01/unknown.jpg",
+   "products/unknown-tracksuits-01/unknown-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/unknown-tracksuits-01/unknown.jpg"
+    ]
+   },
+   {
+    "color": "brown",
+    "images": [
+     "products/unknown-tracksuits-01/unknown-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lacoste-tracksuits-07",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-07/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-08",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-08/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-09",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-09/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-10",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-10/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-11",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-11/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-01/boss.jpg",
+   "products/boss-tracksuits-01/boss-2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-02/boss.jpg",
+   "products/boss-tracksuits-02/boss-2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-03/boss.jpg",
+   "products/boss-tracksuits-03/boss-2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-04",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-04/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-tracksuits-01/columbia.jpg",
+   "products/columbia-tracksuits-01/columbia-2.jpg",
+   "products/columbia-tracksuits-01/columbia-3.jpg",
+   "products/columbia-tracksuits-01/columbia-4.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-05",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-05/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "asics-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "asics",
+  "needsReview": false,
+  "images": [
+   "products/asics-tracksuits-01/asics.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "under-armour-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "under-armour",
+  "needsReview": false,
+  "images": [
+   "products/under-armour-tracksuits-01/under-armour.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tracksuits-02/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-12",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-12/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "asics-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "asics",
+  "needsReview": false,
+  "images": [
+   "products/asics-tracksuits-02/asics.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tracksuits-03/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "asics-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "asics",
+  "needsReview": false,
+  "images": [
+   "products/asics-tracksuits-03/asics.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tracksuits-02/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "under-armour-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "under-armour",
+  "needsReview": false,
+  "images": [
+   "products/under-armour-tracksuits-02/under-armour.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-13",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-13/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-06",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-06/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-tracksuits-01/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-01/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-07",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-07/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-tracksuits-02/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-08",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-08/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-14",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-14/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-09",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-09/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-02/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-10",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-10/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-03/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-tracksuits-01/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-tracksuits-01",
+  "category": "tracksuits",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-tracksuits-01/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-11",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-11/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-tracksuits-02",
+  "category": "tracksuits",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-tracksuits-02/columbia.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-12",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-12/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-15",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-15/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-tracksuits-03",
+  "category": "tracksuits",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-tracksuits-03/columbia.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-13",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-13/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-16",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-16/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-17",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-17/lacoste.jpg",
+   "products/lacoste-tracksuits-17/lacoste-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "green",
+    "images": [
+     "products/lacoste-tracksuits-17/lacoste.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/lacoste-tracksuits-17/lacoste-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "boss-tracksuits-14",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-14/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-18",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-18/lacoste.jpg",
+   "products/lacoste-tracksuits-18/lacoste-2.jpg",
+   "products/lacoste-tracksuits-18/lacoste-3.jpg",
+   "products/lacoste-tracksuits-18/lacoste-4.jpg",
+   "products/lacoste-tracksuits-18/lacoste-5.jpg"
+  ],
+  "variants": [
+   {
+    "color": "green",
+    "images": [
+     "products/lacoste-tracksuits-18/lacoste.jpg"
+    ]
+   },
+   {
+    "color": "beige",
+    "images": [
+     "products/lacoste-tracksuits-18/lacoste-2.jpg"
+    ]
+   },
+   {
+    "color": "grey",
+    "images": [
+     "products/lacoste-tracksuits-18/lacoste-3.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/lacoste-tracksuits-18/lacoste-4.jpg"
+    ]
+   },
+   {
+    "color": "blue",
+    "images": [
+     "products/lacoste-tracksuits-18/lacoste-5.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "boss-tracksuits-15",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-15/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-04",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-04/fred-perry.jpg",
+   "products/fred-perry-tracksuits-04/fred-perry-2.jpg",
+   "products/fred-perry-tracksuits-04/fred-perry-3.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/fred-perry-tracksuits-04/fred-perry.jpg"
+    ]
+   },
+   {
+    "color": "olive",
+    "images": [
+     "products/fred-perry-tracksuits-04/fred-perry-2.jpg"
+    ]
+   },
+   {
+    "color": "cream",
+    "images": [
+     "products/fred-perry-tracksuits-04/fred-perry-3.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fred-perry-tracksuits-05",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-05/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-16",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-16/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-17",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-17/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-18",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-18/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-19",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-19/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-19",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-19/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tracksuits-20",
+  "category": "tracksuits",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tracksuits-20/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-20",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-20/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tracksuits-21",
+  "category": "tracksuits",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tracksuits-21/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-06",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-06/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fred-perry-tracksuits-07",
+  "category": "tracksuits",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tracksuits-07/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-jackets-01",
+  "category": "jackets",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-jackets-01/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-jackets-01",
+  "category": "jackets",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-jackets-01/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-jackets-02",
+  "category": "jackets",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-jackets-02/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-jackets-01",
+  "category": "jackets",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-jackets-01/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-jackets-01",
+  "category": "jackets",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-jackets-01/columbia.jpg",
+   "products/columbia-jackets-01/columbia-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "grey",
+    "images": [
+     "products/columbia-jackets-01/columbia.jpg"
+    ]
+   },
+   {
+    "color": "beige",
+    "images": [
+     "products/columbia-jackets-01/columbia-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burberry-jackets-03",
+  "category": "jackets",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-jackets-03/burberry.jpg",
+   "products/burberry-jackets-03/burberry-2.jpg",
+   "products/burberry-jackets-03/burberry-3.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-jackets-04",
+  "category": "jackets",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-jackets-04/burberry.jpg",
+   "products/burberry-jackets-04/burberry-2.jpg",
+   "products/burberry-jackets-04/burberry-3.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-jackets-02",
+  "category": "jackets",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-jackets-02/columbia.jpg",
+   "products/columbia-jackets-02/columbia-2.jpg",
+   "products/columbia-jackets-02/columbia-3.jpg",
+   "products/columbia-jackets-02/columbia-4.jpg",
+   "products/columbia-jackets-02/columbia-5.jpg",
+   "products/columbia-jackets-02/columbia-6.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/columbia-jackets-02/columbia.jpg",
+     "products/columbia-jackets-02/columbia-2.jpg",
+     "products/columbia-jackets-02/columbia-3.jpg"
+    ]
+   },
+   {
+    "color": "olive",
+    "images": [
+     "products/columbia-jackets-02/columbia-4.jpg",
+     "products/columbia-jackets-02/columbia-5.jpg",
+     "products/columbia-jackets-02/columbia-6.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fred-perry-jackets-01",
+  "category": "jackets",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-jackets-01/fred-perry.jpg",
+   "products/fred-perry-jackets-01/fred-perry-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "olive",
+    "images": [
+     "products/fred-perry-jackets-01/fred-perry.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/fred-perry-jackets-01/fred-perry-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "the-north-face-jackets-01",
+  "category": "jackets",
+  "brand": "the-north-face",
+  "needsReview": false,
+  "images": [
+   "products/the-north-face-jackets-01/the-north-face.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "on-jackets-01",
+  "category": "jackets",
+  "brand": "on",
+  "needsReview": false,
+  "images": [
+   "products/on-jackets-01/on.jpg",
+   "products/on-jackets-01/on-2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-jackets-01",
+  "category": "jackets",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-jackets-01/lacoste.jpg",
+   "products/lacoste-jackets-01/lacoste-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "beige",
+    "images": [
+     "products/lacoste-jackets-01/lacoste.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/lacoste-jackets-01/lacoste-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fendi-shoes-01",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-01/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-02",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-02/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-01",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-01/hermes.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-02",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-02/hermes.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-shoes-01",
+  "category": "shoes",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-shoes-01/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dior-shoes-01",
+  "category": "shoes",
+  "brand": "dior",
+  "needsReview": false,
+  "images": [
+   "products/dior-shoes-01/dior.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dolce-gabbana-shoes-01",
+  "category": "shoes",
+  "brand": "dolce-gabbana",
+  "needsReview": false,
+  "images": [
+   "products/dolce-gabbana-shoes-01/dolce-gabbana.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-shoes-01",
+  "category": "shoes",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-shoes-01/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-shoes-02",
+  "category": "shoes",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-shoes-02/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-03",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-03/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-04",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-04/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-05",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-05/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-shoes-02",
+  "category": "shoes",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-shoes-02/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-06",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-06/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-07",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-07/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "alexander-mcqueen-shoes-01",
+  "category": "shoes",
+  "brand": "alexander-mcqueen",
+  "needsReview": false,
+  "images": [
+   "products/alexander-mcqueen-shoes-01/alexander-mcqueen.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-shoes-01",
+  "category": "shoes",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-shoes-01/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-shoes-01",
+  "category": "shoes",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-shoes-01/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "louis-vuitton-shoes-01",
+  "category": "shoes",
+  "brand": "louis-vuitton",
+  "needsReview": false,
+  "images": [
+   "products/louis-vuitton-shoes-01/louis-vuitton.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "alexander-mcqueen-shoes-02",
+  "category": "shoes",
+  "brand": "alexander-mcqueen",
+  "needsReview": false,
+  "images": [
+   "products/alexander-mcqueen-shoes-02/alexander-mcqueen.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-shoes-03",
+  "category": "shoes",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-shoes-03/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-08",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-08/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-09",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-09/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-03",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-03/hermes.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-10",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-10/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-shoes-01",
+  "category": "shoes",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-shoes-01/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "alexander-mcqueen-shoes-03",
+  "category": "shoes",
+  "brand": "alexander-mcqueen",
+  "needsReview": false,
+  "images": [
+   "products/alexander-mcqueen-shoes-03/alexander-mcqueen.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "alexander-mcqueen-shoes-04",
+  "category": "shoes",
+  "brand": "alexander-mcqueen",
+  "needsReview": false,
+  "images": [
+   "products/alexander-mcqueen-shoes-04/alexander-mcqueen.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-11",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-11/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-shoes-02",
+  "category": "shoes",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-shoes-02/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-shoes-03",
+  "category": "shoes",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-shoes-03/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-04",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-04/hermes.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-05",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-05/hermes.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "alexander-mcqueen-shoes-05",
+  "category": "shoes",
+  "brand": "alexander-mcqueen",
+  "needsReview": false,
+  "images": [
+   "products/alexander-mcqueen-shoes-05/alexander-mcqueen.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-shoes-02",
+  "category": "shoes",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-shoes-02/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-shoes-04",
+  "category": "shoes",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-shoes-04/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-shoes-04",
+  "category": "shoes",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-shoes-04/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-12",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-12/fendi.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-shoes-02",
+  "category": "shoes",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-shoes-02/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-01",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-01/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-02",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-02/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-03",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-03/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-04",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-04/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-shoes-01",
+  "category": "shoes",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-shoes-01/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-05",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-05/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-06",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-06/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-shoes-02",
+  "category": "shoes",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-shoes-02/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-07",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-07/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-shoes-08",
+  "category": "shoes",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-shoes-08/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-shoes-03",
+  "category": "shoes",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-shoes-03/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "karl-lagerfeld-shoes-01",
+  "category": "shoes",
+  "brand": "karl-lagerfeld",
+  "needsReview": false,
+  "images": [
+   "products/karl-lagerfeld-shoes-01/karl-lagerfeld.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-shoes-01",
+  "category": "shoes",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-shoes-01/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-shoes-05",
+  "category": "shoes",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-shoes-05/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "on-shoes-01",
+  "category": "shoes",
+  "brand": "on",
+  "needsReview": false,
+  "images": [
+   "products/on-shoes-01/on.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "nike-shoes-01",
+  "category": "shoes",
+  "brand": "nike",
+  "needsReview": false,
+  "images": [
+   "products/nike-shoes-01/nike.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "on-shoes-02",
+  "category": "shoes",
+  "brand": "on",
+  "needsReview": false,
+  "images": [
+   "products/on-shoes-02/on.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "on-shoes-03",
+  "category": "shoes",
+  "brand": "on",
+  "needsReview": false,
+  "images": [
+   "products/on-shoes-03/on.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "louis-vuitton-shoes-02",
+  "category": "shoes",
+  "brand": "louis-vuitton",
+  "needsReview": false,
+  "images": [
+   "products/louis-vuitton-shoes-02/louis-vuitton.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-shoes-03",
+  "category": "shoes",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-shoes-03/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "louis-vuitton-shoes-03",
+  "category": "shoes",
+  "brand": "louis-vuitton",
+  "needsReview": false,
+  "images": [
+   "products/louis-vuitton-shoes-03/louis-vuitton.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-shoes-04",
+  "category": "shoes",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-shoes-04/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dolce-gabbana-shoes-02",
+  "category": "shoes",
+  "brand": "dolce-gabbana",
+  "needsReview": false,
+  "images": [
+   "products/dolce-gabbana-shoes-02/dolce-gabbana.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dolce-gabbana-shoes-03",
+  "category": "shoes",
+  "brand": "dolce-gabbana",
+  "needsReview": false,
+  "images": [
+   "products/dolce-gabbana-shoes-03/dolce-gabbana.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-shoes-03",
+  "category": "shoes",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-shoes-03/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fendi-shoes-13",
+  "category": "shoes",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-shoes-13/fendi.jpg",
+   "products/fendi-shoes-13/fendi-2.jpg",
+   "products/fendi-shoes-13/fendi-3.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hermes-shoes-06",
+  "category": "shoes",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-shoes-06/hermes.jpg",
+   "products/hermes-shoes-06/hermes-2.jpg",
+   "products/hermes-shoes-06/hermes-3.jpg",
+   "products/hermes-shoes-06/hermes-4.jpg",
+   "products/hermes-shoes-06/hermes-5.jpg",
+   "products/hermes-shoes-06/hermes-6.jpg",
+   "products/hermes-shoes-06/hermes-7.jpg",
+   "products/hermes-shoes-06/hermes-8.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/hermes-shoes-06/hermes.jpg",
+     "products/hermes-shoes-06/hermes-2.jpg",
+     "products/hermes-shoes-06/hermes-3.jpg",
+     "products/hermes-shoes-06/hermes-4.jpg"
+    ]
+   },
+   {
+    "color": "grey-brown",
+    "images": [
+     "products/hermes-shoes-06/hermes-5.jpg",
+     "products/hermes-shoes-06/hermes-6.jpg"
+    ]
+   },
+   {
+    "color": "grey-orange",
+    "images": [
+     "products/hermes-shoes-06/hermes-7.jpg",
+     "products/hermes-shoes-06/hermes-8.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burberry-tops-01",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-01/burberry.jpg",
+   "products/burberry-tops-01/burberry-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "beige",
+    "images": [
+     "products/burberry-tops-01/burberry.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/burberry-tops-01/burberry-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fendi-tops-01",
+  "category": "tops",
+  "brand": "fendi",
+  "needsReview": false,
+  "images": [
+   "products/fendi-tops-01/fendi.jpg",
+   "products/fendi-tops-01/fendi-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/fendi-tops-01/fendi.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/fendi-tops-01/fendi-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hermes-tops-01",
+  "category": "tops",
+  "brand": "hermes",
+  "needsReview": false,
+  "images": [
+   "products/hermes-tops-01/hermes.jpg",
+   "products/hermes-tops-01/hermes-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/hermes-tops-01/hermes.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/hermes-tops-01/hermes-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fred-perry-tops-01",
+  "category": "tops",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tops-01/fred-perry.jpg",
+   "products/fred-perry-tops-01/fred-perry-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/fred-perry-tops-01/fred-perry.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/fred-perry-tops-01/fred-perry-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gucci-tops-01",
+  "category": "tops",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-tops-01/gucci.jpg",
+   "products/gucci-tops-01/gucci-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/gucci-tops-01/gucci.jpg"
+    ]
+   },
+   {
+    "color": "olive",
+    "images": [
+     "products/gucci-tops-01/gucci-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dolce-gabbana-tops-01",
+  "category": "tops",
+  "brand": "dolce-gabbana",
+  "needsReview": false,
+  "images": [
+   "products/dolce-gabbana-tops-01/dolce-gabbana.jpg",
+   "products/dolce-gabbana-tops-01/dolce-gabbana-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/dolce-gabbana-tops-01/dolce-gabbana.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/dolce-gabbana-tops-01/dolce-gabbana-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fred-perry-tops-02",
+  "category": "tops",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tops-02/fred-perry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tops-01",
+  "category": "tops",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tops-01/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-02",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-02/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-tops-01",
+  "category": "tops",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-tops-01/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-03",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-03/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-04",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-04/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dior-tops-01",
+  "category": "tops",
+  "brand": "dior",
+  "needsReview": false,
+  "images": [
+   "products/dior-tops-01/dior.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-05",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-05/burberry.jpg",
+   "products/burberry-tops-05/burberry-2.jpg",
+   "products/burberry-tops-05/burberry-3.jpg"
+  ],
+  "variants": [
+   {
+    "color": "white",
+    "images": [
+     "products/burberry-tops-05/burberry.jpg",
+     "products/burberry-tops-05/burberry-2.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/burberry-tops-05/burberry-3.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burberry-tops-06",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-06/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-07",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-07/burberry.jpg",
+   "products/burberry-tops-07/burberry-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "white",
+    "images": [
+     "products/burberry-tops-07/burberry.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/burberry-tops-07/burberry-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "balmain-tops-01",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-01/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dior-tops-02",
+  "category": "tops",
+  "brand": "dior",
+  "needsReview": false,
+  "images": [
+   "products/dior-tops-02/dior.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-02",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-02/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tops-02",
+  "category": "tops",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tops-02/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tops-03",
+  "category": "tops",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tops-03/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-03",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-03/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-tops-02",
+  "category": "tops",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-tops-02/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "gucci-tops-03",
+  "category": "tops",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-tops-03/gucci.jpg",
+   "products/gucci-tops-03/gucci-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/gucci-tops-03/gucci.jpg"
+    ]
+   },
+   {
+    "color": "cream",
+    "images": [
+     "products/gucci-tops-03/gucci-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dior-tops-03",
+  "category": "tops",
+  "brand": "dior",
+  "needsReview": false,
+  "images": [
+   "products/dior-tops-03/dior.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-04",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-04/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tops-04",
+  "category": "tops",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tops-04/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-tops-05",
+  "category": "tops",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-tops-05/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "moncler-tops-01",
+  "category": "tops",
+  "brand": "moncler",
+  "needsReview": false,
+  "images": [
+   "products/moncler-tops-01/moncler.jpg",
+   "products/moncler-tops-01/moncler-2.jpg",
+   "products/moncler-tops-01/moncler-3.jpg",
+   "products/moncler-tops-01/moncler-4.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/moncler-tops-01/moncler.jpg",
+     "products/moncler-tops-01/moncler-2.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/moncler-tops-01/moncler-3.jpg",
+     "products/moncler-tops-01/moncler-4.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "burberry-tops-08",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-08/burberry.jpg",
+   "products/burberry-tops-08/burberry-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "white",
+    "images": [
+     "products/burberry-tops-08/burberry.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/burberry-tops-08/burberry-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gucci-tops-04",
+  "category": "tops",
+  "brand": "gucci",
+  "needsReview": false,
+  "images": [
+   "products/gucci-tops-04/gucci.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-09",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-09/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "burberry-tops-10",
+  "category": "tops",
+  "brand": "burberry",
+  "needsReview": false,
+  "images": [
+   "products/burberry-tops-10/burberry.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-01",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-01/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-02",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-02/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-03",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-03/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-04",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-04/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-05",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-05/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-06",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-06/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-tops-02",
+  "category": "tops",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-tops-02/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-07",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-07/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-08",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-08/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-09",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-09/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-10",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-10/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-11",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-11/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-12",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-12/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-13",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-13/boss.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-05",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-05/balmain.jpg",
+   "products/balmain-tops-05/balmain-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "white",
+    "images": [
+     "products/balmain-tops-05/balmain.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/balmain-tops-05/balmain-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dsquared2-tops-01",
+  "category": "tops",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-tops-01/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tops-01",
+  "category": "tops",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tops-01/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balenciaga-tops-01",
+  "category": "tops",
+  "brand": "balenciaga",
+  "needsReview": false,
+  "images": [
+   "products/balenciaga-tops-01/balenciaga.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tops-02",
+  "category": "tops",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tops-02/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balenciaga-tops-02",
+  "category": "tops",
+  "brand": "balenciaga",
+  "needsReview": false,
+  "images": [
+   "products/balenciaga-tops-02/balenciaga.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-06",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-06/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "balmain-tops-07",
+  "category": "tops",
+  "brand": "balmain",
+  "needsReview": false,
+  "images": [
+   "products/balmain-tops-07/balmain.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-tops-02",
+  "category": "tops",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-tops-02/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hugo-tops-01",
+  "category": "tops",
+  "brand": "hugo",
+  "needsReview": false,
+  "images": [
+   "products/hugo-tops-01/hugo.jpg",
+   "products/hugo-tops-01/hugo-2.jpg",
+   "products/hugo-tops-01/hugo-3.jpg",
+   "products/hugo-tops-01/hugo-4.jpg",
+   "products/hugo-tops-01/hugo-5.jpg"
+  ],
+  "variants": [
+   {
+    "color": "blue",
+    "images": [
+     "products/hugo-tops-01/hugo.jpg"
+    ]
+   },
+   {
+    "color": "olive",
+    "images": [
+     "products/hugo-tops-01/hugo-2.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/hugo-tops-01/hugo-3.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/hugo-tops-01/hugo-4.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/hugo-tops-01/hugo-5.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dsquared2-tops-03",
+  "category": "tops",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-tops-03/dsquared2.jpg",
+   "products/dsquared2-tops-03/dsquared2-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "white",
+    "images": [
+     "products/dsquared2-tops-03/dsquared2.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/dsquared2-tops-03/dsquared2-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "paul-shark-tops-01",
+  "category": "tops",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-tops-01/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "paul-shark-tops-02",
+  "category": "tops",
+  "brand": "paul-shark",
+  "needsReview": false,
+  "images": [
+   "products/paul-shark-tops-02/paul-shark.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tops-03",
+  "category": "tops",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tops-03/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lacoste-tops-04",
+  "category": "tops",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tops-04/lacoste.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "boss-tops-14",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-14/boss.jpg",
+   "products/boss-tops-14/boss-2.jpg",
+   "products/boss-tops-14/boss-3.jpg"
+  ],
+  "variants": [
+   {
+    "color": "beige",
+    "images": [
+     "products/boss-tops-14/boss.jpg"
+    ]
+   },
+   {
+    "color": "grey",
+    "images": [
+     "products/boss-tops-14/boss-2.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/boss-tops-14/boss-3.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fred-perry-tops-03",
+  "category": "tops",
+  "brand": "fred-perry",
+  "needsReview": false,
+  "images": [
+   "products/fred-perry-tops-03/fred-perry.jpg",
+   "products/fred-perry-tops-03/fred-perry-2.jpg",
+   "products/fred-perry-tops-03/fred-perry-3.jpg"
+  ],
+  "variants": [
+   {
+    "color": "navy",
+    "images": [
+     "products/fred-perry-tops-03/fred-perry.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/fred-perry-tops-03/fred-perry-2.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/fred-perry-tops-03/fred-perry-3.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lacoste-tops-05",
+  "category": "tops",
+  "brand": "lacoste",
+  "needsReview": false,
+  "images": [
+   "products/lacoste-tops-05/lacoste.jpg",
+   "products/lacoste-tops-05/lacoste-2.jpg",
+   "products/lacoste-tops-05/lacoste-3.jpg",
+   "products/lacoste-tops-05/lacoste-4.jpg"
+  ],
+  "variants": [
+   {
+    "color": "green",
+    "images": [
+     "products/lacoste-tops-05/lacoste.jpg"
+    ]
+   },
+   {
+    "color": "beige",
+    "images": [
+     "products/lacoste-tops-05/lacoste-2.jpg"
+    ]
+   },
+   {
+    "color": "black",
+    "images": [
+     "products/lacoste-tops-05/lacoste-3.jpg"
+    ]
+   },
+   {
+    "color": "grey",
+    "images": [
+     "products/lacoste-tops-05/lacoste-4.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "boss-tops-15",
+  "category": "tops",
+  "brand": "boss",
+  "needsReview": false,
+  "images": [
+   "products/boss-tops-15/boss.jpg",
+   "products/boss-tops-15/boss-2.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/boss-tops-15/boss.jpg"
+    ]
+   },
+   {
+    "color": "white",
+    "images": [
+     "products/boss-tops-15/boss-2.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "unknown-pants-01",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-01/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-pants-02",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-02/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-pants-03",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-03/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-pants-04",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-04/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-pants-05",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-05/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dolce-gabbana-pants-01",
+  "category": "pants",
+  "brand": "dolce-gabbana",
+  "needsReview": false,
+  "images": [
+   "products/dolce-gabbana-pants-01/dolce-gabbana.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "unknown-pants-06",
+  "category": "pants",
+  "brand": "unknown",
+  "needsReview": true,
+  "images": [
+   "products/unknown-pants-06/unknown.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-01",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-01/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-02",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-02/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-03",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-03/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-04",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-04/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-05",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-05/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-06",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-06/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-07",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-07/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-08",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-08/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-09",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-09/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-10",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-10/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-11",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-11/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-12",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-12/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-13",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-13/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-14",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-14/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-15",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-15/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-16",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-16/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-17",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-17/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-18",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-18/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-19",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-19/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-20",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-20/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-21",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-21/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-22",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-22/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-23",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-23/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-24",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-24/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-25",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-25/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-26",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-26/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-27",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-27/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-28",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-28/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-29",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-29/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-30",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-30/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diesel-pants-31",
+  "category": "pants",
+  "brand": "diesel",
+  "needsReview": false,
+  "images": [
+   "products/diesel-pants-31/diesel.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-pants-01",
+  "category": "pants",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-pants-01/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-pants-02",
+  "category": "pants",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-pants-02/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-pants-03",
+  "category": "pants",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-pants-03/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-pants-04",
+  "category": "pants",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-pants-04/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "dsquared2-pants-05",
+  "category": "pants",
+  "brand": "dsquared2",
+  "needsReview": false,
+  "images": [
+   "products/dsquared2-pants-05/dsquared2.jpg"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "columbia-pants-01",
+  "category": "pants",
+  "brand": "columbia",
+  "needsReview": false,
+  "images": [
+   "products/columbia-pants-01/columbia.jpg",
+   "products/columbia-pants-01/columbia-2.jpg",
+   "products/columbia-pants-01/columbia-3.jpg"
+  ],
+  "variants": [
+   {
+    "color": "black",
+    "images": [
+     "products/columbia-pants-01/columbia.jpg"
+    ]
+   },
+   {
+    "color": "grey",
+    "images": [
+     "products/columbia-pants-01/columbia-2.jpg"
+    ]
+   },
+   {
+    "color": "navy",
+    "images": [
+     "products/columbia-pants-01/columbia-3.jpg"
+    ]
+   }
+  ]
+ }
+]
