@@ -2,15 +2,15 @@ import Link from "next/link";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import type { Settings } from "@/lib/data";
 import { Logo } from "./logo";
-import { CartButton, LanguageSwitch, MobileMenu, ThemeToggle } from "./header-controls";
+import { CartButton, HeaderShell, LanguageSwitch, MobileMenu, ThemeToggle } from "./header-controls";
 import { Facebook, Instagram, PlusMark, TikTok, WhatsApp } from "./icons";
 
 type Cat = { slug: string; nameHe: string; nameAr: string };
 
 export function PromoBar({ text }: { text: string }) {
   return (
-    <div className="bg-ink text-paper">
-      <p className="mx-auto flex max-w-7xl items-center justify-center gap-2.5 px-4 py-2 text-center text-[13px] font-medium sm:text-sm">
+    <div className="relative z-50 bg-black text-white">
+      <p className="mx-auto flex h-9 max-w-7xl items-center justify-center gap-2.5 truncate px-4 text-center text-[13px] font-medium sm:text-sm">
         <PlusMark width={12} height={12} className="shrink-0 text-plus" />
         {text}
       </p>
@@ -36,17 +36,17 @@ export function Header({
     { href: `/${locale}#delivery`, label: t.nav.delivery },
   ];
   return (
-    <header className="sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
+    <HeaderShell>
+      <div className="mx-auto flex h-16 max-w-[110rem] items-center gap-4 px-4 sm:px-10 lg:px-16">
         <MobileMenu
           links={[...catLinks, ...extra]}
           labels={{ open: t.nav.categories, close: locale === "he" ? "סגירה" : "إغلاق" }}
         />
         <Link href={`/${locale}`} aria-label={t.nav.home} className="shrink-0">
-          <Logo width={132} />
+          <Logo width={140} />
         </Link>
         <nav aria-label={t.nav.categories} className="hidden flex-1 lg:block">
-          <ul className="flex items-center justify-center gap-7 text-[15px]">
+          <ul className="t-ui flex items-center justify-center gap-8">
             {catLinks.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="text-graphite transition hover:text-ink">
@@ -62,7 +62,7 @@ export function Header({
           <CartButton href={`/${locale}/order`} label={t.nav.cart} />
         </div>
       </div>
-    </header>
+    </HeaderShell>
   );
 }
 
@@ -89,7 +89,7 @@ export function Footer({ locale, t, settings, categories }: { locale: Locale; t:
     { href: settings.social.tiktok, label: "TikTok", Icon: TikTok },
   ];
   return (
-    <footer className="mt-24 border-t border-hairline">
+    <footer className="border-t border-hairline">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="max-w-sm">
           <Logo width={170} />

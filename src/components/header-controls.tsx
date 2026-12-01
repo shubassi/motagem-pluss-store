@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { useCart } from "./cart-context";
 import { Bag, Close, Menu, Moon, Sun } from "./icons";
 import type { Locale } from "@/i18n/dictionaries";
@@ -75,7 +76,9 @@ export function MobileMenu({
   labels: { open: string; close: string };
 }) {
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const pathname = usePathname();
+  useEffect(() => setMounted(true), []);
   useEffect(() => setOpen(false), [pathname]);
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -98,8 +101,9 @@ export function MobileMenu({
       >
         <Menu />
       </button>
+      {mounted && createPortal(
       <div
-        className={`fixed inset-0 z-50 bg-paper transition-[opacity,visibility] duration-300 lg:hidden ${
+        className={`fixed inset-0 z-[60] bg-paper transition-[opacity,visibility] duration-300 lg:hidden ${
           open ? "visible opacity-100" : "invisible opacity-0"
         }`}
         role="dialog"
@@ -124,14 +128,42 @@ export function MobileMenu({
                 style={{ transitionDelay: open ? `${60 + i * 40}ms` : "0ms" }}
                 className={`transition duration-500 ease-out-quint ${open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`}
               >
-                <Link href={l.href} className="font-display block border-b border-hairline py-4 text-3xl text-ink">
+                <Link href={l.href} className="t-h2 block border-b border-hairline py-4 !text-3xl text-ink">
                   {l.label}
                 </Link>
               </li>
             ))}
           </ul>
         </nav>
-      </div>
+      </div>,
+      document.body)}
     </>
+  );
+}
+
+/** Transparent over the homepage hero; solid everywhere else and once the hero is scrolled past. */
+export function HeaderShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const isHome = /^\/(he|ar)\/?$/.test(pathname);
+  const [atTop, setOverHero] = useState(true);
+  const overHero = isHome && atTop;
+  useEffect(() => {
+    if (!isHome) return;
+    const on = () => setOverHero(window.scrollY < window.innerHeight - 120);
+    on();
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, [isHome]);
+  return (
+    <header
+      data-overlay={overHero ? "true" : "false"}
+      className="hdr sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur-md"
+    >
+      {children}
+    </header>
   );
 }

@@ -5,191 +5,241 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { srcSet, webp } from "@/lib/images";
 import { Chevron } from "./icons";
 
-export type Slide = { image: string; title: string; subtitle: string; href: string };
+export type Slide = {
+  /** [main, companion, companion] — all supplied product photos of the slide's category */
+  images: string[];
+  title: string;
+  subtitle: string;
+  href: string;
+  alt: string;
+};
 
-const DURATION = 6500;
+const DURATION = 7000;
 
 /*
-  Desktop composition (RTL):  [ title + copy ] [ current photo ] [ next photo, dimmed — click to advance ]
-  Mobile: photo full-bleed on top, copy underneath.
-  Change of slide: the photo is revealed by a vertical wipe while it settles from a slight zoom;
-  title words rise out of a mask. One orchestrated motion, nothing else animates.
+  Full-screen campaign hero.
+  Desktop: a triptych — three portrait photos side by side, edge to edge (portrait photos fill the
+  height without stretching). On change, the three panels are revealed by staggered vertical wipes
+  while the photos slowly settle (Ken Burns). Chapters (category names) run along the bottom with
+  their own progress lines.
+  Mobile: one portrait photo fills the screen; swipe between chapters; progress at the top.
 */
 export function Hero({
   slides,
   labels,
 }: {
   slides: Slide[];
-  labels: { shop: string; prev: string; next: string; goTo: string };
+  labels: { shop: string; prev: string; next: string; goTo: string; viewAll?: string };
 }) {
   const [index, setIndex] = useState(0);
+  const [prev, setPrev] = useState<number | null>(null);
   const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(false);
-  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const n = slides.length;
 
-  const go = useCallback((i: number) => setIndex(((i % n) + n) % n), [n]);
+  const go = useCallback(
+    (i: number) => {
+      setIndex((cur) => {
+        const next = ((i % n) + n) % n;
+        if (next !== cur) setPrev(cur);
+        return next;
+      });
+    },
+    [n],
+  );
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    setReduced(mq.matches);
-    const on = () => setReduced(mq.matches);
-    mq.addEventListener("change", on);
-    return () => mq.removeEventListener("change", on);
+    const set = () => setReduced(mq.matches);
+    set();
+    mq.addEventListener("change", set);
+    return () => mq.removeEventListener("change", set);
   }, []);
 
   useEffect(() => {
     if (paused || reduced || n < 2) return;
-    timer.current = setTimeout(() => go(index + 1), DURATION);
-    return () => {
-      if (timer.current) clearTimeout(timer.current);
-    };
+    const t = setTimeout(() => go(index + 1), DURATION);
+    return () => clearTimeout(t);
   }, [index, paused, reduced, n, go]);
 
-  // touch swipe
+  // Pause when the tab is hidden
+  useEffect(() => {
+    const on = () => setPaused(document.hidden);
+    document.addEventListener("visibilitychange", on);
+    return () => document.removeEventListener("visibilitychange", on);
+  }, []);
+
   const startX = useRef<number | null>(null);
   const onTouchStart = (e: React.TouchEvent) => (startX.current = e.touches[0].clientX);
   const onTouchEnd = (e: React.TouchEvent) => {
     if (startX.current === null) return;
     const dx = e.changedTouches[0].clientX - startX.current;
-    // RTL: swiping right moves forward
-    if (Math.abs(dx) > 45) go(index + (dx > 0 ? 1 : -1));
+    if (Math.abs(dx) > 40) go(index + (dx > 0 ? 1 : -1)); // RTL: swipe right = next
     startX.current = null;
   };
 
   if (!n) return null;
-  const current = slides[index];
-  const next = slides[(index + 1) % n];
+  const s = slides[index];
+
+  const layers = (render: (slide: Slide, active: boolean, i: number) => React.ReactNode) =>
+    slides.map((slide, i) => {
+      const active = i === index;
+      const visible = active || i === prev;
+      if (!visible) return null;
+      return (
+        <div key={i} className={`absolute inset-0 ${active ? "z-10" : "z-0"}`} aria-hidden={!active}>
+          {render(slide, active, i)}
+        </div>
+      );
+    });
 
   return (
     <section
       aria-roledescription="carousel"
-      aria-label="MOTAGEM PLUSS"
-      className="relative overflow-hidden"
+      aria-label={labels.goTo}
+      className="relative isolate -mt-16 h-[calc(100svh-2.25rem)] min-h-[34rem] overflow-hidden bg-black text-white"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      onFocusCapture={() => setPaused(true)}
-      onBlurCapture={() => setPaused(false)}
       onKeyDown={(e) => {
         if (e.key === "ArrowLeft") go(index + 1);
         if (e.key === "ArrowRight") go(index - 1);
       }}
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
     >
-      <div className="mx-auto grid max-w-7xl lg:min-h-[min(calc(100svh-6.5rem),54rem)] lg:grid-cols-12 lg:gap-8 lg:px-6 lg:py-10">
-        {/* photo */}
-        <div
-          className="relative aspect-[4/5] overflow-hidden bg-surface sm:aspect-[16/11] lg:order-2 lg:col-span-4 lg:aspect-auto lg:h-full"
-          onTouchStart={onTouchStart}
-          onTouchEnd={onTouchEnd}
-        >
-          {slides.map((s, i) => (
-            <figure
-              key={s.image + i}
-              aria-hidden={i !== index}
-              className={`absolute inset-0 ${i === index ? "z-10 hero-wipe-in" : "z-0"}`}
-              style={i === index ? undefined : { visibility: i === (index - 1 + n) % n ? "visible" : "hidden" }}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={webp(s.image, 960)}
-                srcSet={srcSet(s.image)}
-                sizes="(min-width: 1024px) 34vw, 100vw"
-                alt={s.title}
-                fetchPriority={i === 0 ? "high" : "auto"}
-                loading={i === 0 ? "eager" : "lazy"}
-                className={`size-full object-cover ${i === index ? "hero-settle" : ""}`}
-              />
-            </figure>
-          ))}
-          {/* progress */}
-          <div className="absolute inset-x-4 bottom-4 z-20 flex gap-1.5" role="tablist" aria-label={labels.goTo}>
-            {slides.map((s, i) => (
-              <button
-                key={i}
-                type="button"
-                role="tab"
-                aria-selected={i === index}
-                aria-label={`${labels.goTo} ${i + 1}: ${s.title}`}
-                onClick={() => go(i)}
-                className="group h-6 flex-1 py-2.5"
-              >
-                <span className="block h-[3px] overflow-hidden rounded-full bg-white/45">
-                  <span
-                    key={i === index ? `on-${index}` : `off-${i}`}
-                    className={`block h-full bg-white ${
-                      i < index ? "w-full" : i === index ? (reduced || paused ? "w-full" : "hero-progress") : "w-0"
-                    }`}
-                    style={i === index && !reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
-                  />
-                </span>
-              </button>
-            ))}
+      {/* ── photos: mobile (single) ── */}
+      <div className="absolute inset-0 md:hidden">
+        {layers((slide, active, i) => (
+          <div className={`absolute inset-0 overflow-hidden ${active && prev !== null ? "hx-wipe" : ""}`}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={webp(slide.images[0], 960)}
+              alt={active ? slide.alt : ""}
+              fetchPriority={i === 0 ? "high" : "auto"}
+              className={`size-full object-cover ${active && !reduced ? "hx-kenburns" : ""}`}
+              style={active ? { animationDuration: `${DURATION + 1500}ms` } : undefined}
+            />
           </div>
-        </div>
+        ))}
+      </div>
 
-        {/* copy */}
-        <div className="flex flex-col justify-center px-5 pb-10 pt-8 sm:px-8 lg:order-1 lg:col-span-5 lg:p-0" aria-live="polite">
-          <p className="text-sm text-mute">
-            {index + 1}/{n}
-          </p>
-          <h1 key={`t-${index}`} className="font-display mt-3 text-[clamp(3.2rem,9vw,7.5rem)] font-light leading-[0.95] text-ink">
-            {current.title.split(" ").map((w, i) => (
-              <span key={i} className="inline-block overflow-hidden pb-[0.12em] align-bottom">
-                <span className="hero-rise inline-block" style={{ animationDelay: `${120 + i * 90}ms` }}>
+      {/* ── photos: desktop triptych ── */}
+      <div className="absolute inset-0 hidden md:block">
+        {layers((slide, active, i) => (
+          <div className="grid h-full grid-cols-[1fr_1.18fr_1fr] gap-px bg-black">
+            {[1, 0, 2].map((imgIdx, panel) => {
+              const src = slide.images[imgIdx] ?? slide.images[0];
+              return (
+                <div
+                  key={panel}
+                  className={`relative overflow-hidden ${active && prev !== null ? "hx-wipe" : ""}`}
+                  style={active && prev !== null ? { animationDelay: `${panel * 140}ms` } : undefined}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={webp(src, 960)}
+                    srcSet={srcSet(src)}
+                    sizes="38vw"
+                    alt={active && panel === 1 ? slide.alt : ""}
+                    fetchPriority={i === 0 && panel === 1 ? "high" : "auto"}
+                    className={`size-full object-cover ${active && !reduced ? "hx-kenburns" : ""}`}
+                    style={active ? { animationDuration: `${DURATION + 1500}ms`, animationDelay: `${panel * 140}ms` } : undefined}
+                  />
+                </div>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+
+      {/* legibility: top for the header, bottom for the copy */}
+      <div className="pointer-events-none absolute inset-0 z-20 bg-[linear-gradient(to_bottom,rgba(0,0,0,.55)_0%,rgba(0,0,0,0)_22%,rgba(0,0,0,0)_45%,rgba(0,0,0,.72)_100%)]" />
+
+      {/* mobile progress (top) */}
+      <div className="absolute inset-x-5 top-20 z-30 flex gap-1.5 md:hidden" aria-hidden>
+        {slides.map((_, i) => (
+          <span key={i} className="h-[2px] flex-1 overflow-hidden rounded-full bg-white/30">
+            <span
+              key={i === index ? `m-${index}` : `mo-${i}`}
+              className={`block h-full bg-white ${i < index ? "w-full" : i === index ? (reduced || paused ? "w-full" : "hx-progress") : "w-0"}`}
+              style={i === index && !reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
+            />
+          </span>
+        ))}
+      </div>
+
+      {/* copy */}
+      <div className="absolute inset-x-0 bottom-0 z-30 px-5 pb-8 sm:px-10 md:pb-28 lg:px-16" aria-live="polite">
+        <div className="mx-auto max-w-[110rem]">
+          <h1 key={`t-${index}`} className="t-display max-w-[14ch] text-white">
+            {s.title.split(" ").map((w, i) => (
+              <span key={i} className="inline-block overflow-hidden pb-[0.08em] align-bottom">
+                <span className="hx-rise inline-block" style={{ animationDelay: `${200 + i * 90}ms` }}>
                   {w}
                   {" "}
                 </span>
               </span>
             ))}
           </h1>
-          <p key={`s-${index}`} className="hero-fade mt-5 max-w-md text-lg text-graphite">
-            {current.subtitle}
+          <p key={`s-${index}`} className="hx-fade t-lead mt-4 max-w-md text-white/85 md:mt-6">
+            {s.subtitle}
           </p>
-          <div className="mt-9 flex items-center gap-3">
+          <div className="mt-7 flex items-center gap-3 md:mt-9">
             <Link
-              href={current.href}
-              className="inline-flex h-13 items-center rounded-full bg-ink px-8 text-base font-semibold text-paper transition hover:bg-plus hover:text-plus-ink"
+              href={s.href}
+              className="t-ui inline-flex h-12 items-center rounded-full bg-white px-8 font-semibold text-black transition hover:bg-plus hover:text-white md:h-14 md:px-10"
             >
               {labels.shop}
             </Link>
-            <button
-              type="button"
-              onClick={() => go(index - 1)}
-              aria-label={labels.prev}
-              className="grid size-13 place-items-center rounded-full border border-hairline text-ink transition hover:border-ink"
-            >
-              <Chevron />
-            </button>
-            <button
-              type="button"
-              onClick={() => go(index + 1)}
-              aria-label={labels.next}
-              className="grid size-13 place-items-center rounded-full border border-hairline text-ink transition hover:border-ink"
-            >
-              <Chevron className="rotate-180" />
-            </button>
+            <div className="hidden gap-2 md:flex">
+              <button
+                type="button"
+                onClick={() => go(index - 1)}
+                aria-label={labels.prev}
+                className="grid size-12 place-items-center rounded-full border border-white/40 text-white backdrop-blur-sm transition hover:border-white hover:bg-white/10 md:size-14"
+              >
+                <Chevron />
+              </button>
+              <button
+                type="button"
+                onClick={() => go(index + 1)}
+                aria-label={labels.next}
+                className="grid size-12 place-items-center rounded-full border border-white/40 text-white backdrop-blur-sm transition hover:border-white hover:bg-white/10 md:size-14"
+              >
+                <Chevron className="rotate-180" />
+              </button>
+            </div>
           </div>
         </div>
+      </div>
 
-        {/* next preview (desktop) */}
-        <button
-          type="button"
-          onClick={() => go(index + 1)}
-          aria-label={`${labels.next}: ${next.title}`}
-          className="group relative hidden overflow-hidden bg-surface lg:order-3 lg:col-span-3 lg:my-16 lg:block"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            key={`n-${index}`}
-            src={webp(next.image, 480)}
-            alt=""
-            loading="lazy"
-            className="hero-fade size-full object-cover opacity-55 grayscale transition duration-700 group-hover:opacity-90 group-hover:grayscale-0"
-          />
-          <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-5 text-start">
-            <span className="font-display block text-2xl text-white">{next.title}</span>
-          </span>
-        </button>
+      {/* desktop chapters (bottom) */}
+      <div className="absolute inset-x-0 bottom-0 z-30 hidden px-10 pb-7 md:block lg:px-16">
+        <ol className="mx-auto grid max-w-[110rem] gap-6" style={{ gridTemplateColumns: `repeat(${n}, minmax(0, 1fr))` }}>
+          {slides.map((slide, i) => (
+            <li key={i}>
+              <button
+                type="button"
+                onClick={() => go(i)}
+                aria-label={`${labels.goTo} ${i + 1}: ${slide.title}`}
+                aria-current={i === index}
+                className={`group block w-full text-start transition ${i === index ? "text-white" : "text-white/55 hover:text-white"}`}
+              >
+                <span className="block h-px overflow-hidden bg-white/25">
+                  <span
+                    key={i === index ? `d-${index}` : `do-${i}`}
+                    className={`block h-full bg-white ${i === index ? (reduced || paused ? "w-full" : "hx-progress") : "w-0"}`}
+                    style={i === index && !reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
+                  />
+                </span>
+                <span className="t-ui mt-3 flex items-baseline gap-3">
+                  <span className="tabular-nums text-white/50">{i + 1}</span>
+                  {slide.title}
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );

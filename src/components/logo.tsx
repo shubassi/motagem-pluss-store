@@ -16,7 +16,7 @@ export function Logo({ width = 150, className = "" }: { width?: number; classNam
         alt=""
         width={1080}
         height={1080}
-        className="absolute inset-x-0 top-1/2 w-full max-w-none -translate-y-1/2 dark:hidden"
+        className="logo-black absolute inset-x-0 top-1/2 w-full max-w-none -translate-y-1/2"
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -24,7 +24,7 @@ export function Logo({ width = 150, className = "" }: { width?: number; classNam
         alt=""
         width={1080}
         height={1080}
-        className="absolute inset-x-0 top-1/2 hidden w-full max-w-none -translate-y-1/2 dark:block"
+        className="logo-white absolute inset-x-0 top-1/2 w-full max-w-none -translate-y-1/2"
       />
     </span>
   );

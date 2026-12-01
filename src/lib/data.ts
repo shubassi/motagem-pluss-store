@@ -9,6 +9,10 @@ const { categories, brands, products, productImages, productColors, cities, hero
 
 export const TAGS = { catalog: "catalog", settings: "settings", content: "content" } as const;
 
+/** Cache entries are scoped to the deployment, so a new deploy (e.g. one that ran a data migration)
+ *  never serves data cached by the previous one. Admin edits still revalidate by tag instantly. */
+const BUILD = process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "local";
+
 /* ───────────────────────── settings ───────────────────────── */
 
 export type Settings = {
@@ -33,7 +37,7 @@ export const getSettings = unstable_cache(
     const rows = await db.select().from(settings);
     return Object.fromEntries(rows.map((r) => [r.key, r.value])) as Settings;
   },
-  ["settings"],
+  ["settings", BUILD],
   { tags: [TAGS.settings], revalidate: 3600 },
 );
 
@@ -76,7 +80,7 @@ export const getCategories = unstable_cache(
       .orderBy(asc(categories.sortOrder));
     return rows;
   },
-  ["categories"],
+  ["categories", BUILD],
   { tags: [TAGS.catalog], revalidate: 3600 },
 );
 
@@ -154,7 +158,7 @@ export const getProductsByCategory = unstable_cache(
     const rows = limit ? await q.limit(limit) : await q;
     return toCards(rows, await attachImages(rows), locale);
   },
-  ["products-by-category"],
+  ["products-by-category", BUILD],
   { tags: [TAGS.catalog, TAGS.settings], revalidate: 3600 },
 );
 
@@ -196,7 +200,7 @@ export const getProduct = unstable_cache(
       images: imgs.map((i) => ({ url: i.url, colorId: i.colorId })),
     };
   },
-  ["product"],
+  ["product", BUILD],
   { tags: [TAGS.catalog], revalidate: 3600 },
 );
 
@@ -205,17 +209,17 @@ export const getProduct = unstable_cache(
 export const getHeroSlides = unstable_cache(
   async () =>
     db.select().from(heroSlides).where(eq(heroSlides.enabled, true)).orderBy(asc(heroSlides.sortOrder)),
-  ["hero"],
+  ["hero", BUILD],
   { tags: [TAGS.content], revalidate: 3600 },
 );
 
 export const getCities = unstable_cache(
   async () => db.select().from(cities).where(eq(cities.enabled, true)).orderBy(asc(cities.sortOrder)),
-  ["cities"],
+  ["cities", BUILD],
   { tags: [TAGS.settings], revalidate: 3600 },
 );
 
-export const getSizeGuides = unstable_cache(async () => db.select().from(sizeGuides), ["size-guides"], {
+export const getSizeGuides = unstable_cache(async () => db.select().from(sizeGuides), ["size-guides", BUILD], {
   tags: [TAGS.content],
   revalidate: 3600,
 });
