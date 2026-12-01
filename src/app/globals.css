@@ -1,1 +1,188 @@
 @import "tailwindcss";
+
+/* Fonts are self-hosted from npm (no external requests at runtime). */
+@import "@fontsource/frank-ruhl-libre/hebrew-300.css";
+@import "@fontsource/frank-ruhl-libre/hebrew-500.css";
+@import "@fontsource/frank-ruhl-libre/latin-300.css";
+@import "@fontsource/frank-ruhl-libre/latin-500.css";
+@import "@fontsource/amiri/arabic-400.css";
+@import "@fontsource/amiri/arabic-700.css";
+@import "@fontsource/amiri/latin-400.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-400.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-500.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-600.css";
+@import "@fontsource/ibm-plex-sans-hebrew/latin-400.css";
+@import "@fontsource/ibm-plex-sans-hebrew/latin-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  MOTAGEM PLUSS tokens
+  paper    – showroom wall white (cool, not cream)
+  surface  – card / panel
+  ink      – the logo's black
+  graphite – secondary text
+  hairline – rules and borders
+  plus     – the logo's "+" — the one accent, used sparingly
+*/
+:root {
+  --paper: #f2f2ef;
+  --surface: #ffffff;
+  --ink: #000000;
+  --graphite: #4d4d4a;
+  --mute: #8a8a85;
+  --hairline: #dcdcd7;
+  --plus: #ff0054;
+  --plus-ink: #ffffff;
+  --overlay: rgba(0, 0, 0, 0.42);
+  color-scheme: light;
+}
+
+.dark {
+  --paper: #19191a;
+  --surface: #232325;
+  --ink: #f2f1ee;
+  --graphite: #b4b3ae;
+  --mute: #85847f;
+  --hairline: #343437;
+  --plus: #ff2e6f;
+  --plus-ink: #ffffff;
+  --overlay: rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-graphite: var(--graphite);
+  --color-mute: var(--mute);
+  --color-hairline: var(--hairline);
+  --color-plus: var(--plus);
+  --color-plus-ink: var(--plus-ink);
+
+  --font-display: "Frank Ruhl Libre", "Amiri", Georgia, serif;
+  --font-body: "IBM Plex Sans Hebrew", "IBM Plex Sans Arabic", system-ui, sans-serif;
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arabic pages swap the families; Latin brand names still fall back cleanly. */
+html[lang="ar"] {
+  --font-display: "Amiri", "Frank Ruhl Libre", Georgia, serif;
+  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans Hebrew", system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+html[lang="ar"] .font-display {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+:focus-visible {
+  outline: 2px solid var(--plus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--plus);
+  color: var(--plus-ink);
+}
+
+/* Leaflet must not inherit RTL mirroring for tiles. */
+.leaflet-container {
+  direction: ltr;
+  font-family: var(--font-body);
+  background: var(--surface);
+}
+/* delivery map pins: Israel = ink dot, Jerusalem = brand plus, West Bank = ring */
+.mp-pin {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  box-shadow: 0 0 0 3px var(--surface);
+}
+.mp-pin--israel { background: var(--ink); }
+.mp-pin--west_bank { background: var(--surface); border: 3px solid var(--ink); }
+.mp-pin--jerusalem {
+  border-radius: 0;
+  box-shadow: none;
+  background:
+    linear-gradient(var(--plus), var(--plus)) center / 100% 4px no-repeat,
+    linear-gradient(var(--plus), var(--plus)) center / 4px 100% no-repeat;
+  width: 16px;
+  height: 16px;
+}
+.mp-tip {
+  font-family: var(--font-body);
+  font-weight: 600;
+  background: var(--ink);
+  color: var(--paper);
+  border: 0;
+  border-radius: 999px;
+  padding: 3px 10px;
+  box-shadow: none;
+}
+.mp-tip::before { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── hero motion (the page's single orchestrated moment) ── */
+@keyframes hero-wipe {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes hero-settle {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+@keyframes hero-rise {
+  from { transform: translateY(105%); }
+  to { transform: translateY(0); }
+}
+@keyframes hero-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes hero-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.hero-wipe-in { animation: hero-wipe 1s var(--ease-out-quint) both; }
+.hero-settle { animation: hero-settle 1.6s var(--ease-out-quint) both; }
+.hero-rise { animation: hero-rise 0.9s var(--ease-out-quint) both; }
+.hero-fade { animation: hero-fade 0.8s ease 0.25s both; }
+.hero-progress { animation: hero-progress linear forwards; }
