@@ -73,7 +73,7 @@ export function WhatsAppFloat({ number, label }: { number: string; label: string
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="group fixed bottom-5 end-5 z-40 flex items-center gap-2 rounded-full bg-[#25D366] p-3.5 text-white shadow-[0_10px_30px_-8px_rgba(37,211,102,0.65)] transition hover:scale-105 sm:px-5"
+      className="group fixed bottom-5 start-5 z-40 flex items-center gap-2 rounded-full bg-[#25D366] p-3.5 text-white shadow-[0_10px_30px_-8px_rgba(37,211,102,0.65)] transition hover:scale-105 sm:px-5"
     >
       <WhatsApp width={26} height={26} />
       <span className="hidden text-sm font-semibold sm:inline">{label}</span>

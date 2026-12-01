@@ -1,52 +1,92 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { srcSet, webp } from "@/lib/images";
-import { Chevron } from "./icons";
+import { Facebook, Instagram, PlusMark, TikTok } from "./icons";
 
 export type Slide = {
-  /** [main, companion, companion] — all supplied product photos of the slide's category */
-  images: string[];
+  image: string;
   title: string;
   subtitle: string;
   href: string;
   alt: string;
 };
 
+type Labels = {
+  shop: string;
+  prev: string;
+  next: string;
+  goTo: string;
+  collection: string;
+  winter: string;
+  brandsRing: string;
+  social: string;
+};
+
 const DURATION = 7000;
+const pad = (n: number) => String(n).padStart(2, "0");
+
+/** Black disc with the logo's "+" at its centre; our brand names run around it and turn slowly. */
+function BrandRing({ brands, label, size, href }: { brands: string[]; label: string; size: number; href: string }) {
+  const text = `${brands.join("  •  ")}  •  `.toUpperCase();
+  const id = `ring-${useId().replace(/:/g, "")}`;
+  return (
+    <Link
+      href={href}
+      aria-label={label}
+      className="group relative grid place-items-center rounded-full"
+      style={{ width: size, height: size }}
+    >
+      <svg viewBox="0 0 200 200" className="hx-spin absolute inset-0 size-full" aria-hidden direction="ltr" style={{ direction: "ltr" }}>
+        <defs>
+          <path id={id} d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0" />
+        </defs>
+        <text direction="ltr" className="fill-current text-ink" style={{ fontFamily: '"Heebo Variable", sans-serif', fontWeight: 600, letterSpacing: "0.18em" }} fontSize="12.5">
+          <textPath href={`#${id}`} textLength="502" lengthAdjust="spacingAndGlyphs">
+            {text}
+          </textPath>
+        </text>
+      </svg>
+      <span className="grid size-[58%] place-items-center rounded-full bg-black shadow-[0_14px_40px_-12px_rgba(0,0,0,.6)] transition duration-500 group-hover:scale-105">
+        <PlusMark width="38%" height="38%" className="text-plus" strokeWidth={2.6} />
+      </span>
+    </Link>
+  );
+}
+
+function Arrow({ dir }: { dir: "prev" | "next" }) {
+  // RTL: "next" points left
+  return (
+    <svg viewBox="0 0 24 24" width={20} height={20} fill="none" stroke="currentColor" strokeWidth={1.6} aria-hidden>
+      {dir === "next" ? <path d="M19 12H5m6-6-6 6 6 6" /> : <path d="M5 12h14m-6-6 6 6-6 6" />}
+    </svg>
+  );
+}
 
 /*
-  Full-screen campaign hero.
-  Desktop: a triptych — three portrait photos side by side, edge to edge (portrait photos fill the
-  height without stretching). On change, the three panels are revealed by staggered vertical wipes
-  while the photos slowly settle (Ken Burns). Chapters (category names) run along the bottom with
-  their own progress lines.
-  Mobile: one portrait photo fills the screen; swipe between chapters; progress at the top.
+  Campaign hero, split composition (mirrors the reference for RTL):
+  [ photo · "winter collection" · brand ring · counter + arrows ]  [ title · rule · copy · two actions ]  [ vertical socials ]
+  Mobile: photo on top (ring and label sit on it), copy and controls underneath.
 */
 export function Hero({
   slides,
+  brands,
+  social,
+  collectionHref,
   labels,
 }: {
   slides: Slide[];
-  labels: { shop: string; prev: string; next: string; goTo: string; viewAll?: string };
+  brands: string[];
+  social: { instagram: string; facebook: string; tiktok: string };
+  collectionHref: string;
+  labels: Labels;
 }) {
   const [index, setIndex] = useState(0);
-  const [prev, setPrev] = useState<number | null>(null);
   const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(false);
   const n = slides.length;
-
-  const go = useCallback(
-    (i: number) => {
-      setIndex((cur) => {
-        const next = ((i % n) + n) % n;
-        if (next !== cur) setPrev(cur);
-        return next;
-      });
-    },
-    [n],
-  );
+  const go = useCallback((i: number) => setIndex(((i % n) + n) % n), [n]);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -62,184 +102,163 @@ export function Hero({
     return () => clearTimeout(t);
   }, [index, paused, reduced, n, go]);
 
-  // Pause when the tab is hidden
-  useEffect(() => {
-    const on = () => setPaused(document.hidden);
-    document.addEventListener("visibilitychange", on);
-    return () => document.removeEventListener("visibilitychange", on);
-  }, []);
-
   const startX = useRef<number | null>(null);
-  const onTouchStart = (e: React.TouchEvent) => (startX.current = e.touches[0].clientX);
-  const onTouchEnd = (e: React.TouchEvent) => {
-    if (startX.current === null) return;
-    const dx = e.changedTouches[0].clientX - startX.current;
-    if (Math.abs(dx) > 40) go(index + (dx > 0 ? 1 : -1)); // RTL: swipe right = next
-    startX.current = null;
-  };
-
   if (!n) return null;
   const s = slides[index];
 
-  const layers = (render: (slide: Slide, active: boolean, i: number) => React.ReactNode) =>
-    slides.map((slide, i) => {
-      const active = i === index;
-      const visible = active || i === prev;
-      if (!visible) return null;
-      return (
-        <div key={i} className={`absolute inset-0 ${active ? "z-10" : "z-0"}`} aria-hidden={!active}>
-          {render(slide, active, i)}
-        </div>
-      );
-    });
+  const controls = (
+    <div className="flex items-end gap-6">
+      <p className="flex items-baseline gap-2 tabular-nums" dir="ltr" aria-live="polite">
+        <span className="text-[clamp(2.5rem,3.6vw,3.6rem)] font-light leading-none text-ink">{pad(index + 1)}</span>
+        <span className="text-mute">/ {pad(n)}</span>
+      </p>
+      <div className="flex gap-2">
+        <button
+          type="button"
+          onClick={() => go(index - 1)}
+          aria-label={labels.prev}
+          className="grid size-12 place-items-center border border-hairline bg-paper/70 text-ink backdrop-blur transition hover:border-ink"
+        >
+          <Arrow dir="prev" />
+        </button>
+        <button
+          type="button"
+          onClick={() => go(index + 1)}
+          aria-label={labels.next}
+          className="grid size-12 place-items-center bg-ink text-paper transition hover:bg-plus hover:text-white"
+        >
+          <Arrow dir="next" />
+        </button>
+      </div>
+    </div>
+  );
 
   return (
     <section
       aria-roledescription="carousel"
-      aria-label={labels.goTo}
-      className="relative isolate -mt-16 h-[calc(100svh-2.25rem)] min-h-[34rem] overflow-hidden bg-black text-white"
+      aria-label={labels.winter}
+      className="relative overflow-hidden bg-paper"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onKeyDown={(e) => {
         if (e.key === "ArrowLeft") go(index + 1);
         if (e.key === "ArrowRight") go(index - 1);
       }}
-      onTouchStart={onTouchStart}
-      onTouchEnd={onTouchEnd}
     >
-      {/* ── photos: mobile (single) ── */}
-      <div className="absolute inset-0 md:hidden">
-        {layers((slide, active, i) => (
-          <div className={`absolute inset-0 overflow-hidden ${active && prev !== null ? "hx-wipe" : ""}`}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={webp(slide.images[0], 960)}
-              alt={active ? slide.alt : ""}
-              fetchPriority={i === 0 ? "high" : "auto"}
-              className={`size-full object-cover ${active && !reduced ? "hx-kenburns" : ""}`}
-              style={active ? { animationDuration: `${DURATION + 1500}ms` } : undefined}
-            />
-          </div>
-        ))}
-      </div>
-
-      {/* ── photos: desktop triptych ── */}
-      <div className="absolute inset-0 hidden md:block">
-        {layers((slide, active, i) => (
-          <div className="grid h-full grid-cols-[1fr_1.18fr_1fr] gap-px bg-black">
-            {[1, 0, 2].map((imgIdx, panel) => {
-              const src = slide.images[imgIdx] ?? slide.images[0];
-              return (
-                <div
-                  key={panel}
-                  className={`relative overflow-hidden ${active && prev !== null ? "hx-wipe" : ""}`}
-                  style={active && prev !== null ? { animationDelay: `${panel * 140}ms` } : undefined}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={webp(src, 960)}
-                    srcSet={srcSet(src)}
-                    sizes="38vw"
-                    alt={active && panel === 1 ? slide.alt : ""}
-                    fetchPriority={i === 0 && panel === 1 ? "high" : "auto"}
-                    className={`size-full object-cover ${active && !reduced ? "hx-kenburns" : ""}`}
-                    style={active ? { animationDuration: `${DURATION + 1500}ms`, animationDelay: `${panel * 140}ms` } : undefined}
-                  />
-                </div>
-              );
-            })}
-          </div>
-        ))}
-      </div>
-
-      {/* legibility: top for the header, bottom for the copy */}
-      <div className="pointer-events-none absolute inset-0 z-20 bg-[linear-gradient(to_bottom,rgba(0,0,0,.55)_0%,rgba(0,0,0,0)_22%,rgba(0,0,0,0)_45%,rgba(0,0,0,.72)_100%)]" />
-
-      {/* mobile progress (top) */}
-      <div className="absolute inset-x-5 top-20 z-30 flex gap-1.5 md:hidden" aria-hidden>
-        {slides.map((_, i) => (
-          <span key={i} className="h-[2px] flex-1 overflow-hidden rounded-full bg-white/30">
-            <span
-              key={i === index ? `m-${index}` : `mo-${i}`}
-              className={`block h-full bg-white ${i < index ? "w-full" : i === index ? (reduced || paused ? "w-full" : "hx-progress") : "w-0"}`}
-              style={i === index && !reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
-            />
-          </span>
-        ))}
-      </div>
-
-      {/* copy */}
-      <div className="absolute inset-x-0 bottom-0 z-30 px-5 pb-8 sm:px-10 md:pb-28 lg:px-16" aria-live="polite">
-        <div className="mx-auto max-w-[110rem]">
-          <h1 key={`t-${index}`} className="t-display max-w-[14ch] text-white">
-            {s.title.split(" ").map((w, i) => (
-              <span key={i} className="inline-block overflow-hidden pb-[0.08em] align-bottom">
-                <span className="hx-rise inline-block" style={{ animationDelay: `${200 + i * 90}ms` }}>
-                  {w}
-                  {" "}
-                </span>
+      <div className="grid lg:h-[calc(100svh-6.25rem)] lg:min-h-[38rem] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)]">
+        {/* ── copy (start side) ── */}
+        <div className="relative order-2 flex flex-col justify-center px-5 pb-10 pt-8 sm:px-10 lg:order-1 lg:pe-12 lg:ps-28 lg:pb-16 lg:pt-10">
+          {/* vertical socials, outer edge */}
+          <nav aria-label={labels.social} className="absolute inset-y-0 start-8 hidden flex-col items-center justify-center gap-5 lg:flex">
+            {[
+              { href: social.instagram, label: "Instagram", Icon: Instagram },
+              { href: social.facebook, label: "Facebook", Icon: Facebook },
+              { href: social.tiktok, label: "TikTok", Icon: TikTok },
+            ].map(({ href, label, Icon }, i) => (
+              <span key={label} className="flex flex-col items-center gap-5">
+                {i > 0 && <span className="h-6 w-px bg-hairline" aria-hidden />}
+                <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="text-graphite transition hover:text-ink">
+                  <Icon width={18} height={18} />
+                </a>
               </span>
             ))}
-          </h1>
-          <p key={`s-${index}`} className="hx-fade t-lead mt-4 max-w-md text-white/85 md:mt-6">
-            {s.subtitle}
-          </p>
-          <div className="mt-7 flex items-center gap-3 md:mt-9">
-            <Link
-              href={s.href}
-              className="t-ui inline-flex h-12 items-center rounded-full bg-white px-8 font-semibold text-black transition hover:bg-plus hover:text-white md:h-14 md:px-10"
-            >
-              {labels.shop}
-            </Link>
-            <div className="hidden gap-2 md:flex">
-              <button
-                type="button"
-                onClick={() => go(index - 1)}
-                aria-label={labels.prev}
-                className="grid size-12 place-items-center rounded-full border border-white/40 text-white backdrop-blur-sm transition hover:border-white hover:bg-white/10 md:size-14"
+          </nav>
+
+          <div key={`c-${index}`} className="max-w-xl">
+            <h1 className="t-display text-ink">
+              {s.title.split(" ").map((w, i) => (
+                <span key={i} className="inline-block overflow-hidden pb-[0.1em] align-bottom">
+                  <span className="hx-rise inline-block" style={{ animationDelay: `${80 + i * 90}ms` }}>
+                    {w}
+                    {" "}
+                  </span>
+                </span>
+              ))}
+            </h1>
+            <span className="hx-fade mt-7 block h-[2px] w-14 bg-ink" aria-hidden />
+            <p className="hx-fade t-lead mt-7 max-w-md text-graphite">{s.subtitle}</p>
+            <div className="hx-fade mt-9 flex flex-wrap gap-3">
+              <Link
+                href={s.href}
+                className="t-ui inline-flex h-14 items-center gap-3 bg-ink px-8 font-semibold text-paper transition hover:bg-plus hover:text-white"
               >
-                <Chevron />
-              </button>
-              <button
-                type="button"
-                onClick={() => go(index + 1)}
-                aria-label={labels.next}
-                className="grid size-12 place-items-center rounded-full border border-white/40 text-white backdrop-blur-sm transition hover:border-white hover:bg-white/10 md:size-14"
+                {labels.shop}
+                <Arrow dir="next" />
+              </Link>
+              <Link
+                href={collectionHref}
+                className="t-ui inline-flex h-14 items-center border border-ink/30 px-8 font-semibold text-ink transition hover:border-ink"
               >
-                <Chevron className="rotate-180" />
-              </button>
+                {labels.collection}
+              </Link>
             </div>
           </div>
-        </div>
-      </div>
 
-      {/* desktop chapters (bottom) */}
-      <div className="absolute inset-x-0 bottom-0 z-30 hidden px-10 pb-7 md:block lg:px-16">
-        <ol className="mx-auto grid max-w-[110rem] gap-6" style={{ gridTemplateColumns: `repeat(${n}, minmax(0, 1fr))` }}>
+          <div className="mt-10 lg:hidden">{controls}</div>
+        </div>
+
+        {/* ── photo (end side) ── */}
+        <div
+          className="relative order-1 aspect-[4/5] overflow-hidden bg-surface sm:aspect-[16/12] lg:order-2 lg:aspect-auto lg:h-full"
+          onTouchStart={(e) => (startX.current = e.touches[0].clientX)}
+          onTouchEnd={(e) => {
+            if (startX.current === null) return;
+            const dx = e.changedTouches[0].clientX - startX.current;
+            if (Math.abs(dx) > 40) go(index + (dx > 0 ? 1 : -1));
+            startX.current = null;
+          }}
+        >
           {slides.map((slide, i) => (
-            <li key={i}>
-              <button
-                type="button"
-                onClick={() => go(i)}
-                aria-label={`${labels.goTo} ${i + 1}: ${slide.title}`}
-                aria-current={i === index}
-                className={`group block w-full text-start transition ${i === index ? "text-white" : "text-white/55 hover:text-white"}`}
-              >
-                <span className="block h-px overflow-hidden bg-white/25">
-                  <span
-                    key={i === index ? `d-${index}` : `do-${i}`}
-                    className={`block h-full bg-white ${i === index ? (reduced || paused ? "w-full" : "hx-progress") : "w-0"}`}
-                    style={i === index && !reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
-                  />
-                </span>
-                <span className="t-ui mt-3 flex items-baseline gap-3">
-                  <span className="tabular-nums text-white/50">{i + 1}</span>
-                  {slide.title}
-                </span>
-              </button>
-            </li>
+            <div
+              key={i}
+              aria-hidden={i !== index}
+              className={`absolute inset-0 transition-opacity duration-[1100ms] ease-out ${i === index ? "z-10 opacity-100" : "z-0 opacity-0"}`}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={webp(slide.image, 960)}
+                srcSet={srcSet(slide.image)}
+                sizes="(min-width:1024px) 54vw, 100vw"
+                alt={i === index ? slide.alt : ""}
+                fetchPriority={i === 0 ? "high" : "auto"}
+                loading={i === 0 ? "eager" : "lazy"}
+                className={`size-full object-cover ${i === index && !reduced ? "hx-kenburns" : ""}`}
+                style={i === index ? { animationDuration: `${DURATION + 2000}ms` } : undefined}
+              />
+            </div>
           ))}
-        </ol>
+          {/* legibility for the label */}
+          <div className="pointer-events-none absolute inset-0 z-20 bg-[linear-gradient(to_top,rgba(0,0,0,.5),rgba(0,0,0,0)_38%)] lg:bg-[linear-gradient(to_bottom,rgba(0,0,0,.45),rgba(0,0,0,0)_30%)]" />
+
+          {/* "winter collection" written on the photo */}
+          <p className="absolute bottom-6 start-6 z-30 text-white sm:bottom-8 sm:start-8 lg:bottom-auto lg:start-10 lg:top-10">
+            <span className="block text-[clamp(1.6rem,3vw,2.75rem)] font-bold leading-none tracking-tight [text-shadow:0_2px_24px_rgba(0,0,0,.35)]">
+              {labels.winter}
+            </span>
+          </p>
+
+          {/* brand ring */}
+          <div className="absolute end-5 top-5 z-30 sm:end-8 sm:top-8 lg:end-12 lg:top-14">
+            <div className="hidden rounded-full bg-paper/85 p-2 backdrop-blur lg:block">
+              <BrandRing brands={brands} label={labels.brandsRing} size={170} href={collectionHref} />
+            </div>
+            <div className="rounded-full bg-paper/85 p-1.5 backdrop-blur lg:hidden">
+              <BrandRing brands={brands} label={labels.brandsRing} size={104} href={collectionHref} />
+            </div>
+          </div>
+
+          {/* counter + arrows (desktop) */}
+          <div className="absolute bottom-10 end-12 z-30 hidden rounded-sm bg-paper/80 px-5 py-4 backdrop-blur lg:block">{controls}</div>
+
+          {/* progress */}
+          <div className="absolute inset-x-0 bottom-0 z-30 h-[3px] bg-white/25" aria-hidden>
+            <span
+              key={`p-${index}`}
+              className={`block h-full bg-plus ${reduced || paused ? "w-full" : "hx-progress"}`}
+              style={!reduced ? { animationDuration: `${DURATION}ms`, animationPlayState: paused ? "paused" : "running" } : undefined}
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

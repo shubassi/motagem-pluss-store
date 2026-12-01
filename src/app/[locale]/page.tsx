@@ -82,10 +82,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     const title = (he ? s.titleHe : s.titleAr) || (cat ? (he ? cat.nameHe : cat.nameAr) : "MOTAGEM PLUSS");
     const subtitle = (he ? s.subtitleHe : s.subtitleAr) || (cat ? (he ? cat.descriptionHe : cat.descriptionAr) : "");
     const href = s.ctaHref.startsWith("/") ? `/${locale}${s.ctaHref === "/" ? "" : s.ctaHref}` : s.ctaHref;
-    const pool = slug ? pickDiverse(allByCat[slug] ?? [], 12) : [];
-    const companions = pool.map((p) => p.image).filter((u) => u !== s.image);
     return {
-      images: [s.image, companions[1] ?? companions[0] ?? s.image, companions[3] ?? companions[2] ?? s.image],
+      image: s.image,
       title,
       subtitle,
       href,
@@ -115,6 +113,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     illustration: g.illustration,
   }));
 
+  // The brand ring names the labels we carry most, from the real catalog.
+  const brandCount = new Map<string, number>();
+  for (const list of Object.values(allByCat)) for (const p of list) if (p.brand) brandCount.set(p.brand, (brandCount.get(p.brand) ?? 0) + 1);
+  const ringBrands = [...brandCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([b]) => b);
+
   const minQty = settings.freeDeliveryMinQty;
   const trust = [t.trust.whatsapp, t.trust.home, t.trust.free, t.trust.easy, t.trust.service];
   const rowLabels = {
@@ -129,10 +132,18 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   return (
     <>
-      {show.hero && slides.length > 0 && <Hero slides={slides} labels={t.hero} />}
+      {show.hero && slides.length > 0 && (
+        <Hero
+          slides={slides}
+          brands={ringBrands}
+          social={settings.social}
+          collectionHref={`/${locale}#categories`}
+          labels={t.hero}
+        />
+      )}
 
       {show.categories && (
-        <div id="categories">
+        <div id="categories" className="scroll-mt-16">
           {cats.map((c) => (
             <CategoryRow
               key={c.slug}

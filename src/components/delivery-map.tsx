@@ -182,11 +182,6 @@ export function DeliveryMap({
                         }`}
                       >
                         {c.name}
-                        {g.region === "west_bank" && c.fee !== null && (
-                          <span dir="ltr" className="ms-1.5 opacity-70">
-                            {c.fee} ₪
-                          </span>
-                        )}
                       </button>
                     </li>
                   ))}

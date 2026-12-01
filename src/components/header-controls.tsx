@@ -141,29 +141,7 @@ export function MobileMenu({
   );
 }
 
-/** Transparent over the homepage hero; solid everywhere else and once the hero is scrolled past. */
+/** Sticky header shell (solid on every page). */
 export function HeaderShell({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
-  const isHome = /^\/(he|ar)\/?$/.test(pathname);
-  const [atTop, setOverHero] = useState(true);
-  const overHero = isHome && atTop;
-  useEffect(() => {
-    if (!isHome) return;
-    const on = () => setOverHero(window.scrollY < window.innerHeight - 120);
-    on();
-    window.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
-    return () => {
-      window.removeEventListener("scroll", on);
-      window.removeEventListener("resize", on);
-    };
-  }, [isHome]);
-  return (
-    <header
-      data-overlay={overHero ? "true" : "false"}
-      className="hdr sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur-md"
-    >
-      {children}
-    </header>
-  );
+  return <header className="hdr sticky top-0 z-40 border-b border-hairline bg-paper/90 backdrop-blur-md">{children}</header>;
 }
