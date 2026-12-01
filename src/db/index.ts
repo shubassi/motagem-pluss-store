@@ -6,8 +6,8 @@ import * as schema from "./schema";
 const globalForDb = globalThis as unknown as { sql?: ReturnType<typeof postgres> };
 
 function client() {
-  const url = process.env.DATABASE_URL;
-  if (!url) throw new Error("DATABASE_URL is not set");
+  // No connection is opened until the first query, so a missing URL only fails when data is requested.
+  const url = process.env.DATABASE_URL ?? "postgres://missing-database-url@127.0.0.1:1/none";
   // prepare:false is required for Supabase's transaction pooler (port 6543).
   return postgres(url, { prepare: false, max: 5 });
 }
