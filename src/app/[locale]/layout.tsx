@@ -2,14 +2,14 @@ import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import { getDictionary, isLocale, locales, type Locale } from "@/i18n/dictionaries";
+import { getDictionary, isLocale, type Locale } from "@/i18n/dictionaries";
 import { getCategories, getSettings } from "@/lib/data";
 import { CartProvider } from "@/components/cart-context";
 import { Footer, Header, PromoBar, WhatsAppFloat } from "@/components/site-chrome";
 
-export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
-}
+// Rendered per request (theme cookie + live catalog); data is cached with unstable_cache, so this stays fast.
+// Nothing touches the database at build time except migrations.
+export const dynamic = "force-dynamic";
 
 export const viewport: Viewport = {
   themeColor: [

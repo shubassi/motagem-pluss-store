@@ -7,7 +7,6 @@ import { DeliveryMap, type MapCity } from "@/components/delivery-map";
 import { SizeGuide, type Guide } from "@/components/size-guide";
 import { PlusMark, WhatsApp } from "@/components/icons";
 
-export const revalidate = 3600;
 
 function pickDiverse<T extends { brand: string; id: number }>(list: T[], n: number): T[] {
   const seen = new Set<string>();
